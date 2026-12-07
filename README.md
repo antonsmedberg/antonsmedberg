@@ -3,15 +3,17 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.webp">
     <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. An illustration of Västra Hamnen with Turning Torso, the houses along the promenade and Öresundsbron on the horizon.">
+    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö, open to iOS, Android, Java and QA roles. An illustration of Västra Hamnen with Turning Torso, the houses along the promenade and Öresundsbron on the horizon.">
   </picture>
 </a>
 
-<p align="center"><sub>Västra Hamnen in Malmö, drawn in code.</sub></p>
+<p align="center"><sub>Västra Hamnen in Malmö. Copenhagen is one bridge away.</sub></p>
 
 I build iOS apps that do the heavy work on the phone itself. Subtl writes captions without uploading a second of video. DeviceMonitor maps a Wi-Fi network without an account, and Träffbild scores a paper target from a single photo.
 
-My focus is how an app feels in the hand, which is what my mentor at Axis Communications singled out during my internship there. I'm open to iOS and mobile roles in Skåne, Copenhagen or remote.
+My focus is how an app feels in the hand, which is what my mentor at Axis Communications singled out during my internship there.
+
+Beyond iOS, I've built Java backends with Spring Boot and SQL, and I write unit and UI tests for my apps. I'm open to iOS, Android, Java and QA roles in Skåne, Copenhagen or remote.
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-work-dark.png"><img src="assets/head-work-light.png" width="202" alt="Selected work"></picture></h3>
 
@@ -33,6 +35,13 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
     <td><b><a href="https://github.com/antonsmedberg/Traffbild">Träffbild</a></b><br>A 25 m pistol trainer that scores a photographed target and explains the group.<br><code>RealityKit</code> <code>Core&nbsp;Graphics</code> <code>Swift&nbsp;Testing</code></td>
   </tr>
 </table>
+
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-tools-dark.png"><img src="assets/head-tools-light.png" width="119" alt="Toolbox"></picture></h3>
+
+<p><b>Mobile</b>&nbsp;&nbsp;<code>Swift&nbsp;6</code> <code>SwiftUI</code> <code>UIKit</code> <code>Swift&nbsp;Concurrency</code> <code>SwiftData</code> <code>Kotlin</code> <code>Jetpack&nbsp;Compose</code></p>
+<p><b>Backend</b>&nbsp;&nbsp;<code>Java</code> <code>Spring&nbsp;Boot</code> <code>JPA</code> <code>SQL</code> <code>REST&nbsp;APIs</code> <code>Docker</code></p>
+<p><b>Quality</b>&nbsp;&nbsp;<code>Swift&nbsp;Testing</code> <code>XCTest</code> <code>XCUITest</code> <code>JUnit</code> <code>TDD</code> <code>GitHub&nbsp;Actions</code></p>
+<p><b>Also</b>&nbsp;&nbsp;<code>Python</code> <code>Metal</code> <code>ARKit</code> <code>Foundation&nbsp;Models</code></p>
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-path-dark.png"><img src="assets/head-path-light.png" width="212" alt="How I got here"></picture></h3>
 
