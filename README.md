@@ -39,7 +39,7 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
 <table>
   <tr><td><b>iOS developer intern</b> at Axis Communications<br>2026 · Live video controls, async/await and OpenTelemetry tracing in a production app</td></tr>
   <tr><td><b>First open source pull request</b><br>2026 · Merged into Bitcraze's <a href="https://github.com/bitcraze/crazyflie2-ios-client/pull/50">Crazyflie iOS client</a></td></tr>
-  <tr><td><b>Java and backend development</b><br>2024–2026 · Spring Boot, SQL, test-driven development and IT security, with Distinction in 15 of 16 courses</td></tr>
+  <tr><td><b>Java and backend development</b><br>2024–2026 · Spring Boot, SQL, TDD and IT security, Distinction in 15 of 16 courses</td></tr>
   <tr><td><b>Software testing, Python for AI, UX and accessibility</b><br>2024–2025 · Three shorter courses, each with Distinction</td></tr>
   <tr><td><b>On-device machine learning</b><br>2023–2024 · Models that run on Apple and Android devices</td></tr>
   <tr><td><b>Android developer intern</b> at Weavy<br>2023 · A chat app in Kotlin and Jetpack Compose</td></tr>
