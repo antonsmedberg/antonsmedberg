@@ -3,11 +3,11 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.webp">
     <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Beside the name stands Malmö's harbour from my portfolio, cut out with Turning Torso and the houses along the quay.">
+    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. An illustration of Västra Hamnen with Turning Torso, the houses along the promenade and Öresundsbron on the horizon.">
   </picture>
 </a>
 
-<p align="center"><sub>The city is cut out of my portfolio, built in three.js.</sub></p>
+<p align="center"><sub>Västra Hamnen in Malmö, drawn in code.</sub></p>
 
 I build iOS apps that do the heavy work on the phone itself. Subtl writes captions without uploading a second of video. DeviceMonitor maps a Wi-Fi network without an account, and Träffbild scores a paper target from a single photo.
 
@@ -50,7 +50,7 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
 
 I competed in judo when I was younger, in the Swedish Championships and at tournaments abroad.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.webp"><img src="assets/skyline-light.webp" width="760" alt="Malmö's skyline drawn in line, with a light on top of Turning Torso."></picture></p>
+<p align="center"><img src="assets/torso-mark.svg" width="360" alt=""></p>
 
 <p align="center">
   <a href="https://antonsmedberg.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.png"><img src="assets/btn-portfolio-light.png" height="32" alt="Portfolio"></picture></a>&nbsp;
