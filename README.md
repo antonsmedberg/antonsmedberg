@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.webp">
     <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö, open to iOS, Android, Java and QA roles. An illustration of Västra Hamnen with Turning Torso, the houses along the promenade and Öresundsbron on the horizon.">
+    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö, open to iOS, Android, Java and QA roles. An illustration of Västra Hamnen with Turning Torso against the sun, the houses along the promenade and Öresundsbron on the horizon.">
   </picture>
 </a>
 
