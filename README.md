@@ -1,13 +1,11 @@
 <a href="https://antonsmedberg.pages.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
-    <img src="assets/banner-light.jpg" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Behind the text is Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+    <img src="assets/banner-light.webp" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Behind the text is Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post.">
   </picture>
 </a>
 
 <p align="center"><sub>The harbour is my portfolio, built in three.js. Its light follows the clock in Malmö.</sub></p>
-
-<p align="center"><img src="assets/wave.svg" width="72" alt=""></p>
 
 I build iOS apps that do the heavy work on the phone itself. Subtl writes captions without uploading a second of video. DeviceMonitor maps a Wi-Fi network without an account, and Träffbild scores a paper target from a single photo.
 
@@ -46,7 +44,7 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
 <table>
   <tr>
     <td><code>2026</code></td>
-    <td><b>iOS developer intern</b> at Axis Communications<br><sub>Live video controls in a production app, async/await under strict concurrency, and Datadog and OpenTelemetry tracing</sub></td>
+    <td><b>iOS developer intern</b> at Axis Communications<br><sub>Live video controls, async/await and OpenTelemetry tracing in a production app</sub></td>
   </tr>
   <tr>
     <td><code>2026</code></td>
