@@ -1,7 +1,7 @@
 <a href="https://antonsmedberg.pages.dev/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Behind the text is Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post.">
+    <img src="assets/banner-light.webp" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Behind the text is Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post, fading into the page.">
   </picture>
 </a>
 
@@ -10,13 +10,6 @@
 I build iOS apps that do the heavy work on the phone itself. Subtl writes captions without uploading a second of video. DeviceMonitor maps a Wi-Fi network without an account, and Träffbild scores a paper target from a single photo.
 
 My focus is how an app feels in the hand, which is what my mentor at Axis Communications singled out during my internship there. I'm open to iOS and mobile roles in Skåne, Copenhagen or remote.
-
-<a href="https://antonsmedberg.pages.dev/work/subtl">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.png">
-    <img src="assets/now-light.png" width="100%" alt="Now, December 2026: getting Subtl ready for the App Store. Captions in English and Swedish, made on the iPhone. No account, no uploads.">
-  </picture>
-</a>
 
 ###### Selected work
 
