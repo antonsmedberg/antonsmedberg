@@ -1,17 +1,19 @@
 <a href="https://antonsmedberg.pages.dev/">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.webp">
+    <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö. Behind the title is Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post.">
+    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Beside the name stands Malmö's harbour from my portfolio, cut out with Turning Torso and the houses along the quay.">
   </picture>
 </a>
 
-<p align="center"><sub>The harbour is my portfolio, built in three.js.</sub></p>
+<p align="center"><sub>The city is cut out of my portfolio, built in three.js.</sub></p>
 
 I build iOS apps that do the heavy work on the phone itself. Subtl writes captions without uploading a second of video. DeviceMonitor maps a Wi-Fi network without an account, and Träffbild scores a paper target from a single photo.
 
 My focus is how an app feels in the hand, which is what my mentor at Axis Communications singled out during my internship there. I'm open to iOS and mobile roles in Skåne, Copenhagen or remote.
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-work-dark.png"><img src="assets/head-work-light.png" width="209" alt="Selected work"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-work-dark.png"><img src="assets/head-work-light.png" width="202" alt="Selected work"></picture></h3>
 
 <table>
   <tr>
@@ -32,7 +34,7 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
   </tr>
 </table>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-path-dark.png"><img src="assets/head-path-light.png" width="219" alt="How I got here"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-path-dark.png"><img src="assets/head-path-light.png" width="212" alt="How I got here"></picture></h3>
 
 <table>
   <tr><td><b>iOS developer intern</b> at Axis Communications<br>2026 · Live video controls, async/await and OpenTelemetry tracing in a production app</td></tr>
@@ -44,11 +46,11 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
   <tr><td><b>iPhone and Android programming</b><br>2022–2023 · Swift and Kotlin, with Distinction for the internship and the final project</td></tr>
 </table>
 
-<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-judo-dark.png"><img src="assets/head-judo-light.png" width="305" alt="Before code, the mat"></picture></h3>
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-judo-dark.png"><img src="assets/head-judo-light.png" width="295" alt="Before code, the mat"></picture></h3>
 
 I competed in judo when I was younger, in the Swedish Championships and at tournaments abroad.
 
-<p align="center"><img src="assets/wave-footer.svg" width="640" alt=""></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.webp"><img src="assets/skyline-light.webp" width="760" alt="Malmö's skyline drawn in line, with a light on top of Turning Torso."></picture></p>
 
 <p align="center">
   <a href="https://antonsmedberg.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.png"><img src="assets/btn-portfolio-light.png" height="32" alt="Portfolio"></picture></a>&nbsp;
