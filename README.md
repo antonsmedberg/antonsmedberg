@@ -1,7 +1,9 @@
 <a href="https://antonsmedberg.pages.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Behind the text is Malmö's harbour from my portfolio in evening light, with Turning Torso and Grip the griffin on a mooring post.">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light.webp">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-motion.webp">
+    <img src="assets/banner-light-motion.webp" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Behind the text is Malmö's harbour from my portfolio in evening light, with Turning Torso and Grip the griffin on a mooring post.">
   </picture>
 </a>
 
