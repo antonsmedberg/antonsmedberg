@@ -1,7 +1,7 @@
 <a href="https://antonsmedberg.pages.dev/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Behind the text is Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post, fading into the page.">
+    <img src="assets/banner-light.webp" alt="Anton Smedberg, iOS developer in Malmö, open to iOS and mobile roles. Behind the text is Malmö's harbour from my portfolio in evening light, with Turning Torso and Grip the griffin on a mooring post.">
   </picture>
 </a>
 
@@ -69,7 +69,7 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
 
 I competed in judo when I was younger, in the Swedish Championships and at tournaments abroad.
 
-<p align="center"><img src="assets/wave.svg" width="72" alt=""></p>
+<p align="center"><img src="assets/divider.svg" width="360" alt=""></p>
 
 <p align="center">
   <a href="https://antonsmedberg.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.png"><img src="assets/btn-portfolio-light.png" height="38" alt="Portfolio"></picture></a>&nbsp;
