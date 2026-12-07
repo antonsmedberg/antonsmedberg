@@ -1,9 +1,7 @@
 <a href="https://antonsmedberg.pages.dev/">
   <picture>
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-motion.webp">
-    <img src="assets/banner-light-motion.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö. The title sits on the water of Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+    <img src="assets/banner-light.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö. Behind the title is Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post.">
   </picture>
 </a>
 
@@ -13,7 +11,7 @@ I build iOS apps that do the heavy work on the phone itself. Subtl writes captio
 
 My focus is how an app feels in the hand, which is what my mentor at Axis Communications singled out during my internship there. I'm open to iOS and mobile roles in Skåne, Copenhagen or remote.
 
-###### Selected work
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-work-dark.png"><img src="assets/head-work-light.png" width="209" alt="Selected work"></picture></h3>
 
 <table>
   <tr>
@@ -34,7 +32,7 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
   </tr>
 </table>
 
-###### How I got here
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-path-dark.png"><img src="assets/head-path-light.png" width="219" alt="How I got here"></picture></h3>
 
 <table>
   <tr><td><b>iOS developer intern</b> at Axis Communications<br>2026 · Live video controls, async/await and OpenTelemetry tracing in a production app</td></tr>
@@ -46,11 +44,11 @@ My focus is how an app feels in the hand, which is what my mentor at Axis Commun
   <tr><td><b>iPhone and Android programming</b><br>2022–2023 · Swift and Kotlin, with Distinction for the internship and the final project</td></tr>
 </table>
 
-###### Before code, the mat
+<h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-judo-dark.png"><img src="assets/head-judo-light.png" width="305" alt="Before code, the mat"></picture></h3>
 
 I competed in judo when I was younger, in the Swedish Championships and at tournaments abroad.
 
-<p align="center"><img src="assets/divider.svg" width="300" alt=""></p>
+<p align="center"><img src="assets/wave-footer.svg" width="640" alt=""></p>
 
 <p align="center">
   <a href="https://antonsmedberg.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.png"><img src="assets/btn-portfolio-light.png" height="32" alt="Portfolio"></picture></a>&nbsp;
