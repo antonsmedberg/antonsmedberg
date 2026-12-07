@@ -1,113 +1,56 @@
-<div align="center">
+<a href="https://antonsmedberg.pages.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.jpg">
+    <img src="assets/banner-light.jpg" alt="Anton Smedberg, iOS developer in Malmö, open to junior roles. Behind the text is Malmö's harbour from my portfolio, with Turning Torso and Grip the griffin on a mooring post.">
+  </picture>
+</a>
 
-# Anton Smedberg
+I'm an iOS developer in Malmö with a focus on UI and UX, which is what my mentor at Axis Communications singled out. I'm looking for my first junior role in iOS, Android or Java, in Skåne, Copenhagen or remote. I work in Swedish and English.
 
-**iOS Developer** · Swift · SwiftUI · Swift Concurrency · Metal · AVFoundation
+The harbour behind my name is my portfolio, built in three.js. Its light follows the clock in Malmö, and GitHub shows you the day or the dusk version to match your theme.
 
-Malmö · Lund · Öresund · Greater Copenhagen — on-site, hybrid or remote
+## Now
 
-[Portfolio](https://antonsmedberg.github.io/) · [LinkedIn](https://www.linkedin.com/in/anton-smedberg-a9aa6121b/) · [anton@smedberg.eu](mailto:anton@smedberg.eu)
+### <img src="assets/icon-subtl.png" width="28" align="center" alt=""> Subtl
 
-</div>
+My own app for video captions on iPhone and iPad. I'm the only developer, and I'm preparing it for the App Store. Speech recognition, translation and the Ask Subtl assistant all run on the phone, with no account and no uploads. It is built with Swift 6, SpeechAnalyzer, Foundation Models and App Intents. The code stays private until release. [About Subtl](https://antonsmedberg.pages.dev/work/subtl)
 
-I build native iOS apps in Swift and SwiftUI. Most of my work sits where concurrency meets media and system frameworks: `async/await` and actors under Swift 6 strict concurrency, AVFoundation pipelines, Metal rendering, on-device speech.
+## Public work
 
-For five months I worked in the Mobile Apps team at **Axis Communications** in Lund. I shipped Swift and SwiftUI features and bug fixes in an established production codebase — live-video controls for microphone, speaker and PTZ, an interactive SwiftUI Canvas interface, and a migration of selected asynchronous flows to `async/await` under strict Swift Concurrency requirements. I instrumented a multi-step workflow with Datadog and OpenTelemetry so failures could be traced instead of guessed at. Every task went through pull request, code review, testing and QA alongside iOS and Android developers.
+### <img src="assets/icon-devicemonitor.png" width="28" align="center" alt=""> [DeviceMonitor](https://github.com/antonsmedberg/DeviceMonitor)
 
-Since then I have built my own projects end to end: architecture, tests, CI, documentation, release. I am looking for an iOS role in Skåne or across the bridge where code quality and knowledge sharing shape the daily work.
+Who's on your Wi-Fi, right now. It started as my final project at Grit Academy, graded Distinction, and I kept building it into my own app. The monitoring engine runs in an actor and writes to SwiftData every 500 ms, while the views only read snapshots. Device names from the network reach the on-device model as fenced data, so they can't steer it.
 
-*iOS-utvecklare i Malmö/Lund. Öppen för roller i Skåne, Öresundsregionen och Köpenhamn.*
+### <img src="assets/icon-metalvisualkit.png" width="28" align="center" alt=""> [MetalVisualKit](https://github.com/antonsmedberg/MetalVisualKit)
 
----
+A Swift package that turns LiDAR depth into about 49,000 points on the GPU and animates 1,400 particles in a compute shader. My first loader looked busy but wrong. Velocity had moved to pixels per second while the styling curve still expected per-frame values, so every sprite hit the size cap.
 
-## Selected work
+### [Crazyflie iOS client](https://github.com/bitcraze/crazyflie2-ios-client/pull/50)
 
-### [MetalVisualKit](https://github.com/antonsmedberg/MetalVisualKit) — GPU rendering as a Swift package
+My first open source pull request. I updated the iOS version requirement in Bitcraze's docs, and they merged it in November 2026.
 
-![License](https://img.shields.io/github/license/antonsmedberg/MetalVisualKit?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/antonsmedberg/MetalVisualKit?style=flat-square)
+## Where I've worked
 
-An MIT-licensed SPM package for GPU-first UI on iOS: a Metal compute simulation of roughly 1,400 particles, and a LiDAR point-cloud renderer that unprojects about 49,000 points per frame on the GPU.
+**Axis Communications, Lund** · iOS developer intern · Jan–May 2026<br>
+I built live video controls for microphone, speaker and PTZ in a production app. I moved selected flows to async/await under strict concurrency. I also traced a multi-step flow with Datadog and OpenTelemetry, so the team can see where it fails. My manager wrote in his letter: "We give him our best recommendation."
 
-`Swift` `Metal` `MetalKit` `ARKit` `SwiftUI` `Swift Package Manager` `DocC` `GitHub Actions`
+**Weavy, Malmö** · Android developer intern · Apr–Nov 2023<br>
+An Android chat app in Kotlin and Jetpack Compose on top of Weavy's REST API.
 
-<details>
-<summary>Engineering details</summary>
+**Education:** two Swedish higher vocational diplomas (YH). Java Developer at Grit Academy, 2024–2026, with Distinction in 15 of 16 courses. iPhone and Android Programmer at Malmö Yrkeshögskola, 2022–2023.
 
-- 15-test suite covering the compute pipeline, run in CI on every push
-- Example app shipped in the repo, DocC archive built from source
-- Custom `depthPalette()` instead of the standard turbo colormap
-- Verified in an iOS 26.5 simulator with Xcode 26.6; on-device LiDAR validation is the remaining step before the v0.1.0 tag
+## Before code
 
-</details>
-
-### [DeviceMonitor](https://github.com/antonsmedberg/DeviceMonitor) — degree project, device status and history
-
-An iOS app for viewing device state over time, built to be readable and testable rather than clever. Service, storage and view-model boundaries are separated, persistence is local, and the test suite runs in CI.
-
-`Swift` `SwiftUI` `SwiftData` `MVVM` `Swift Concurrency` `XCTest` `XCUITest` `GitHub Actions`
-
-<details>
-<summary>Engineering details</summary>
-
-- Six unit tests plus a UI smoke test, run on GitHub Actions
-- Search and filtering over persisted history
-- Written as my final project (examensarbete) and kept as a reference for how I structure a codebase
-
-</details>
-
-### Subtl — on-device video captioning *(in development)*
-
-Captions for short-form video, generated entirely on device with Apple's SpeechAnalyzer and SpeechTranscriber. No uploads, no account. The transcription engine is an actor, the app is built under Swift 6 strict concurrency, and preview and export are held to the same rendering result so what you see is what you get out.
-
-`Swift 6` `SpeechAnalyzer` `AVFoundation` `Core Animation` `os.Logger` `StoreKit 2`
-
-<details>
-<summary>Engineering details</summary>
-
-- Five caption styles (Karaoke, Boxed, Clean, Pop, Typewriter) driven by a single style source of truth
-- Export composed with `AVVideoCompositionCoreAnimationTool`; preview/export parity enforced
-- Zero third-party dependencies — AVFoundation's hardware acceleration removed the case for FFmpeg
-- Signpost instrumentation for stage timing; Metal effects stay out until profiling justifies them
-
-</details>
-
----
-
-## Experience
-
-**iOS Developer, LIA — Mobile Apps** · Axis Communications, Lund · Jan–May 2026
-Live-video controls (microphone, speaker, PTZ), SwiftUI Canvas interface, `async/await` migration under strict concurrency, Datadog/OpenTelemetry instrumentation. Jira-based agile workflow: refinement, pull requests, code review, QA.
-
-**Android Developer, Internship** · Weavy, Malmö · Apr–Nov 2023
-Android chat app in Kotlin and Jetpack Compose with authentication, API integrations and responsive UI.
-
-## Education
-
-**Java Developer — Backend & Web Development** · Grit Academy · 2024–2026
-Higher Vocational Education (Yrkeshögskoleexamen, EQF/SeQF level 5): Java, Spring Boot, JPA, SQL, REST APIs, testing, Git-based workflows.
-
-**iPhone & Android Application Development** · Malmö Yrkeshögskola · 2022–2023
-Swift/iOS, Kotlin/Android, UX. Additional coursework in on-device ML, Python for AI, testing and digital accessibility.
+I competed in judo at elite level when I was younger, in the Swedish Championships and internationally. Before my first YH programme in 2022, I worked as a recruitment researcher and ran my own online shop.
 
 ## Stack
 
-**iOS** — Swift · SwiftUI · UIKit · Swift Concurrency · async/await · actors · Combine · SwiftData · AVFoundation · Metal/MetalKit · ARKit · SpeechAnalyzer · MVVM · SPM · accessibility
+**iOS:** Swift 6, SwiftUI, UIKit, Swift Concurrency, SwiftData, AVFoundation, App Intents, Metal, ARKit, Foundation Models<br>
+**Quality:** Swift Testing, XCTest, XCUITest, GitHub Actions, Instruments, accessibility with VoiceOver and Dynamic Type<br>
+**Also:** Kotlin, Jetpack Compose, Java, Spring Boot, SQL
 
-**Quality & delivery** — Xcode · XCTest · XCUITest · Git · GitHub Actions · CI · code review · debugging · QA · Jira · Datadog · OpenTelemetry
+## Contact
 
-**Also** — Kotlin · Jetpack Compose · Java · Spring Boot · REST APIs · SQL · JPA · GraphQL
+[Portfolio](https://antonsmedberg.pages.dev/) · [CV](https://antonsmedberg.pages.dev/cv/) · [LinkedIn](https://www.linkedin.com/in/anton-smedberg-a9aa6121b/) · [anton@smedberg.eu](mailto:anton@smedberg.eu)
 
-## Languages
-
-Swedish (native) · English (professional working proficiency) · reading Danish
-
----
-
-<div align="center">
-
-[Portfolio](https://antonsmedberg.github.io/) · [LinkedIn](https://www.linkedin.com/in/anton-smedberg-a9aa6121b/) · [anton@smedberg.eu](mailto:anton@smedberg.eu)
-
-A written recommendation from an Engineering Manager at Axis Communications is available on request.
-
-</div>
+På svenska: jag är iOS-utvecklare i Malmö och söker mitt första juniorjobb inom iOS, Android eller Java. [Portfolio och CV på svenska](https://antonsmedberg.pages.dev/sv/)
