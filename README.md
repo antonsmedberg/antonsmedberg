@@ -13,9 +13,12 @@ I build iOS apps that do the heavy work on the phone itself. Subtl writes captio
 
 My focus is how an app feels in the hand, which is what my mentor at Axis Communications singled out during my internship there. I'm open to iOS and mobile roles in Skåne, Copenhagen or remote.
 
-###### Now, December 2026
-
-I'm getting Subtl ready for the App Store, with captions in English and Swedish.
+<a href="https://antonsmedberg.pages.dev/work/subtl">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.png">
+    <img src="assets/now-light.png" width="100%" alt="Now, December 2026: getting Subtl ready for the App Store. Captions in English and Swedish, made on the iPhone. No account, no uploads.">
+  </picture>
+</a>
 
 ###### Selected work
 
@@ -42,44 +45,46 @@ I'm getting Subtl ready for the App Store, with captions in English and Swedish.
 
 <table>
   <tr>
-    <td><sub>2026</sub></td>
+    <td><code>2026</code></td>
     <td><b>iOS developer intern</b> at Axis Communications<br><sub>Live video controls in a production app, async/await under strict concurrency, and Datadog and OpenTelemetry tracing</sub></td>
   </tr>
   <tr>
-    <td><sub>2026</sub></td>
+    <td><code>2026</code></td>
     <td><b>First open source pull request</b>, merged into Bitcraze's <a href="https://github.com/bitcraze/crazyflie2-ios-client/pull/50">Crazyflie iOS client</a></td>
   </tr>
   <tr>
-    <td><sub>2024–26</sub></td>
+    <td><code>2024–26</code></td>
     <td><b>Java and backend development</b><br><sub>Spring Boot, SQL, test-driven development and IT security, with Distinction in 15 of 16 courses</sub></td>
   </tr>
   <tr>
-    <td><sub>2024–25</sub></td>
+    <td><code>2024–25</code></td>
     <td><b>Software testing, Python for AI, UX and accessibility</b><br><sub>Three shorter courses, each with Distinction</sub></td>
   </tr>
   <tr>
-    <td><sub>2023–24</sub></td>
+    <td><code>2023–24</code></td>
     <td><b>On-device machine learning</b><br><sub>Models that run on Apple and Android devices</sub></td>
   </tr>
   <tr>
-    <td><sub>2023</sub></td>
+    <td><code>2023</code></td>
     <td><b>Android developer intern</b> at Weavy<br><sub>A chat app in Kotlin and Jetpack Compose</sub></td>
   </tr>
   <tr>
-    <td><sub>2022–23</sub></td>
+    <td><code>2022–23</code></td>
     <td><b>iPhone and Android programming</b><br><sub>Swift and Kotlin, with Distinction for the internship and the final project</sub></td>
   </tr>
 </table>
 
 ###### Before code, the mat
 
-I competed in judo at elite level, in the Swedish Championships and abroad.
+I competed in judo when I was younger, in the Swedish Championships and at tournaments abroad.
 
 <p align="center"><img src="assets/wave.svg" width="72" alt=""></p>
 
 <p align="center">
-  <a href="https://antonsmedberg.pages.dev/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://antonsmedberg.pages.dev/cv/">CV</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:anton@smedberg.eu">anton@smedberg.eu</a>
+  <a href="https://antonsmedberg.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-portfolio-dark.png"><img src="assets/btn-portfolio-light.png" height="38" alt="Portfolio"></picture></a>&nbsp;
+  <a href="https://antonsmedberg.pages.dev/cv/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cv-dark.png"><img src="assets/btn-cv-light.png" height="38" alt="CV"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.png"><img src="assets/btn-linkedin-light.png" height="38" alt="LinkedIn"></picture></a>&nbsp;
+  <a href="mailto:anton@smedberg.eu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.png"><img src="assets/btn-email-light.png" height="38" alt="Email anton@smedberg.eu"></picture></a>
 </p>
+
+<p align="center"><sub>anton@smedberg.eu</sub></p>
