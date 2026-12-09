@@ -9,9 +9,11 @@
 
 <p align="center"><sub>Västra Hamnen in Malmö. Copenhagen is one bridge away.</sub></p>
 
+<p align="center"><a href="https://antonsmedberg.pages.dev/">Portfolio</a> &nbsp;·&nbsp; <a href="https://antonsmedberg.pages.dev/cv/">CV</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:anton@smedberg.eu">anton@smedberg.eu</a></p>
+
 I build iOS apps that do the heavy work on the phone itself. Subtl writes captions without uploading a second of video. DeviceMonitor maps a Wi-Fi network without an account, and Träffbild scores a paper target from a single photo.
 
-My focus is how an app feels in the hand, which is what my mentor at Axis Communications singled out during my internship there.
+For nearly five months I worked in the iOS team at Axis Communications in Lund. I built live video controls and Datadog and OpenTelemetry tracing in their production app, and my mentor singled out my focus on UI and UX. Now I'm the only developer of Subtl, which I'm getting ready for the App Store.
 
 Beyond iOS, I've built Java backends with Spring Boot and SQL, and I write unit and UI tests for my apps. I'm open to iOS, Android, Java and QA roles in Skåne, Copenhagen or remote.
 
@@ -20,7 +22,7 @@ Beyond iOS, I've built Java backends with Spring Boot and SQL, and I write unit 
 <table>
   <tr>
     <td width="64" align="center"><img src="assets/icon-subtl.png" width="48" alt=""></td>
-    <td><b><a href="https://antonsmedberg.pages.dev/work/subtl">Subtl</a></b> · in development<br>Video captions made on the iPhone. No account, no uploads.<br><code>SpeechAnalyzer</code> <code>Foundation&nbsp;Models</code> <code>App&nbsp;Intents</code></td>
+    <td><b><a href="https://antonsmedberg.pages.dev/work/subtl">Subtl</a></b> · in development · case study<br>Video captions made on the iPhone. No account, no uploads.<br><code>SpeechAnalyzer</code> <code>Foundation&nbsp;Models</code> <code>App&nbsp;Intents</code></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/icon-devicemonitor.png" width="48" alt=""></td>
@@ -47,7 +49,7 @@ Beyond iOS, I've built Java backends with Spring Boot and SQL, and I write unit 
 
 <table>
   <tr><td><b>iOS developer intern</b> at Axis Communications<br>2026 · Live video controls, async/await and OpenTelemetry tracing in a production app</td></tr>
-  <tr><td><b>First open source pull request</b><br>2026 · Merged into Bitcraze's <a href="https://github.com/bitcraze/crazyflie2-ios-client/pull/50">Crazyflie iOS client</a></td></tr>
+  <tr><td><b>First open source pull request</b><br>2026 · A docs fix, merged into Bitcraze's <a href="https://github.com/bitcraze/crazyflie2-ios-client/pull/50">Crazyflie iOS client</a></td></tr>
   <tr><td><b>Java and backend development</b><br>2024–2026 · Spring Boot, SQL, TDD and IT security, Distinction in 15 of 16 courses</td></tr>
   <tr><td><b>Software testing, Python for AI, UX and accessibility</b><br>2024–2025 · Three shorter courses, each with Distinction</td></tr>
   <tr><td><b>On-device machine learning</b><br>2023–2024 · Models that run on Apple and Android devices</td></tr>
