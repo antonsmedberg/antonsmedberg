@@ -1,6 +1,11 @@
 <p align="center">
   <a href="https://antonsmedberg.pages.dev/">
-    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/malmo-dusk.webp"><img src="assets/malmo-harbour.webp" width="100%" alt="Anton Smedberg’s portfolio. A red paper boat between the Öresund Bridge and Turning Torso in Malmö."></picture>
+    <picture>
+      <source media="(max-width: 575px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 870px) and (prefers-color-scheme: dark)" srcset="assets/sound-compact-dark.svg">
+      <source media="(max-width: 575px), (min-width: 768px) and (max-width: 870px)" srcset="assets/sound-compact-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/sound-dark.svg">
+      <img src="assets/sound-light.svg" width="100%" alt="Anton Smedberg’s portfolio. A red paper boat between the Öresund Bridge and Turning Torso in Malmö.">
+    </picture>
   </a>
 </p>
 
@@ -16,13 +21,27 @@ During my internship at **Axis Communications**, I built live camera controls fo
 
 ## Selected work
 
-<p align="center">
-  <a href="https://antonsmedberg.pages.dev/work/subtl"><picture><source media="(max-width: 615px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 899px) and (prefers-color-scheme: dark)" width="100%" srcset="assets/subtl-stack-dark.webp"><source media="(max-width: 615px), (min-width: 768px) and (max-width: 899px)" width="100%" srcset="assets/subtl-stack-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/subtl-dark.webp"><img width="50%" src="assets/subtl-light.webp" alt="Subtl case study. The iPhone caption editor and word styling controls in Studio."></picture></a><a href="https://antonsmedberg.pages.dev/work/crumbbandit"><picture><source media="(max-width: 615px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 899px) and (prefers-color-scheme: dark)" width="100%" srcset="assets/crumb-stack-dark.webp"><source media="(max-width: 615px), (min-width: 768px) and (max-width: 899px)" width="100%" srcset="assets/crumb-stack-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/crumb-dark.webp"><img width="50%" src="assets/crumb-light.webp" alt="Crumb Bandit case study. The title screen of my chase game built with Swift and Godot."></picture></a>
+<p>
+  <a href="https://antonsmedberg.pages.dev/work/subtl">
+    <picture>
+      <source media="(max-width: 379px)" width="50" srcset="assets/subtl-wave-small.webp">
+      <source media="(max-width: 650px), (min-width: 768px) and (max-width: 950px)" width="64" srcset="assets/subtl-wave-compact.webp">
+      <img align="left" src="assets/subtl-wave.webp" width="130" alt="">
+    </picture>
+    <strong>Subtl ↗</strong></a><br>
+  A caption editor that transcribes video on your iPhone.<br>Core Text keeps captions aligned from preview to export.<br clear="all">
 </p>
 
-**[Subtl](https://antonsmedberg.pages.dev/work/subtl)** transcribes video on your iPhone. I use Core Text to keep captions aligned from preview to export.
-
-**[Crumb Bandit](https://antonsmedberg.pages.dev/work/crumbbandit)** runs the same Swift simulation in Godot and SpriteKit. I built a test bot to flag impossible jumps.
+<p>
+  <a href="https://antonsmedberg.pages.dev/work/crumbbandit">
+    <picture>
+      <source media="(max-width: 379px)" width="50" srcset="assets/crumb-shore-small.webp">
+      <source media="(max-width: 650px), (min-width: 768px) and (max-width: 950px)" width="64" srcset="assets/crumb-shore-compact.webp">
+      <img align="left" src="assets/crumb-shore.webp" width="130" alt="">
+    </picture>
+    <strong>Crumb Bandit ↗</strong></a><br>
+  A chase game built in Swift for Godot and SpriteKit.<br>I wrote a bot to catch impossible&nbsp;jumps.<br clear="all">
+</p>
 
 ## Public projects
 
