@@ -1,43 +1,43 @@
-<p>
-<a href="https://antonsmedberg.pages.dev/">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/harbour-night-mobile.webp">
-    <source media="(max-width: 600px)" srcset="assets/harbour-day-mobile.webp">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/harbour-night.webp">
-    <img src="assets/harbour-day.webp" width="100%" alt="Anton Smedberg, iOS developer in Malmö, Sweden. Visit my portfolio.">
-  </picture>
-</a>
+<p align="center">
+  <a href="https://antonsmedberg.pages.dev/">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="assets/malmo-dusk.webp"><img src="assets/malmo-harbour.webp" width="100%" alt="Anton Smedberg’s portfolio. A red paper boat between the Öresund Bridge and Turning Torso in Malmö."></picture>
+  </a>
 </p>
+
+<h3 align="center">I build iOS apps in Malmö.</h3>
 
 <p align="center">
-  <a href="https://antonsmedberg.pages.dev/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://antonsmedberg.pages.dev/cv/">CV</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:anton@smedberg.eu">Email</a>
+  <picture><img src="assets/portfolio.svg" width="17" align="absmiddle" alt=""></picture>&nbsp;<a href="https://antonsmedberg.pages.dev/"><strong>Portfolio</strong></a> &nbsp;
+  <picture><img src="assets/cv.svg" width="17" align="absmiddle" alt=""></picture>&nbsp;<a href="https://antonsmedberg.pages.dev/cv/"><strong>CV</strong></a> &nbsp;
+  <picture><img src="assets/profile.svg" width="17" align="absmiddle" alt=""></picture>&nbsp;<a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/"><strong>LinkedIn</strong></a>
 </p>
 
-I build iOS apps in **Swift and SwiftUI**. During my internship at **Axis Communications**, I added live camera controls and OpenTelemetry tracing to an iOS app. At **Weavy**, I worked on Android chat in Kotlin. I also write Java backends with Spring Boot and SQL.
+During my internship at **Axis Communications**, I built live camera controls for iPhone in **Swift**. At **Weavy**, I worked on Android chat in Kotlin. I also build **SwiftUI** apps and write Java services with Spring&nbsp;Boot.
 
-<h2><img src="assets/paper-boat.svg" width="36" align="absmiddle" alt=""> &nbsp;Selected work</h2>
+## Selected work
 
 <p align="center">
-  <a href="https://antonsmedberg.pages.dev/work/subtl"><picture><source media="(max-width: 600px)" width="100%" srcset="assets/subtl-studio-mobile.webp"><img width="50%" src="assets/subtl-studio.webp" alt="Subtl case study — the narrated sample in Studio and the caption style controls on iPhone"></picture></a><a href="https://antonsmedberg.pages.dev/work/crumbbandit"><picture><source media="(max-width: 600px)" width="100%" srcset="assets/crumb-bandit-mobile.webp"><img width="50%" src="assets/crumb-bandit.webp" alt="Crumb Bandit case study — the title screen and Sunset Shore in the Godot edition"></picture></a>
+  <a href="https://antonsmedberg.pages.dev/work/subtl"><picture><source media="(max-width: 615px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 899px) and (prefers-color-scheme: dark)" width="100%" srcset="assets/subtl-stack-dark.webp"><source media="(max-width: 615px), (min-width: 768px) and (max-width: 899px)" width="100%" srcset="assets/subtl-stack-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/subtl-dark.webp"><img width="50%" src="assets/subtl-light.webp" alt="Subtl case study. The iPhone caption editor and word styling controls in Studio."></picture></a><a href="https://antonsmedberg.pages.dev/work/crumbbandit"><picture><source media="(max-width: 615px) and (prefers-color-scheme: dark), (min-width: 768px) and (max-width: 899px) and (prefers-color-scheme: dark)" width="100%" srcset="assets/crumb-stack-dark.webp"><source media="(max-width: 615px), (min-width: 768px) and (max-width: 899px)" width="100%" srcset="assets/crumb-stack-light.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/crumb-dark.webp"><img width="50%" src="assets/crumb-light.webp" alt="Crumb Bandit case study. The title screen of my chase game built with Swift and Godot."></picture></a>
 </p>
 
-**[Subtl](https://antonsmedberg.pages.dev/work/subtl)** creates captions on your iPhone without uploading the video. In Studio, you can adjust each word’s timing against the waveform. I use the same Core Text outlines for preview and export so every word stays in place.
+**[Subtl](https://antonsmedberg.pages.dev/work/subtl)** transcribes video on your iPhone. I use Core Text to keep captions aligned from preview to export.
 
-**[Crumb Bandit](https://antonsmedberg.pages.dev/work/crumbbandit)** is a chase through seven illustrated worlds. I built one Swift simulation for both Godot and SpriteKit. A test bot plays each obstacle pattern with human reaction limits to catch impossible jumps.
+**[Crumb Bandit](https://antonsmedberg.pages.dev/work/crumbbandit)** runs the same Swift simulation in Godot and SpriteKit. I built a test bot to flag impossible jumps.
 
-<h2><img src="assets/bridge.svg" width="36" align="absmiddle" alt=""> &nbsp;Public projects</h2>
+## Public projects
 
-- **[DeviceMonitor](https://github.com/antonsmedberg/DeviceMonitor)** shows which devices are on your Wi-Fi and tracks latency and outages with Swift Charts.
-- **[MetalVisualKit](https://github.com/antonsmedberg/MetalVisualKit)** brings GPU particles and live LiDAR point clouds to SwiftUI with Metal and ARKit.
-- **[Träffbild](https://github.com/antonsmedberg/Traffbild)** scores a paper target from a photo and flags shots too close to a line to call.
+<picture><img src="assets/network.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/DeviceMonitor"><strong>DeviceMonitor</strong></a> shows which devices are on your Wi-Fi and tracks outages.
 
-I also fixed [SwiftUI trace analysis in Python’s safe path mode](https://github.com/AvdLee/SwiftUI-Agent-Skill/pull/96) and updated the [iOS requirements for Bitcraze’s Crazyflie client](https://github.com/bitcraze/crazyflie2-ios-client/pull/50).
+<picture><img src="assets/layers.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/MetalVisualKit"><strong>MetalVisualKit</strong></a> brings GPU particles and live LiDAR point clouds to SwiftUI.
 
-<p align="center"><a href="https://antonsmedberg.pages.dev/"><img src="assets/sound.svg" width="100%" alt="Explore my interactive Malmö harbour portfolio"></a></p>
+<picture><img src="assets/target.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/Traffbild"><strong>Träffbild</strong></a> scores paper targets from photos and flags close calls for review.
 
-When I was younger, I competed in judo at the Swedish Championships and abroad.
+<picture><img src="assets/pull.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; I fixed [SwiftUI trace analysis in Python’s safe path mode](https://github.com/AvdLee/SwiftUI-Agent-Skill/pull/96) and updated [Bitcraze’s iOS docs](https://github.com/bitcraze/crazyflie2-ios-client/pull/50).
 
-**I’m open to iOS, Android, Java and QA roles** in Skåne, in Copenhagen or on a remote team. [anton@smedberg.eu](mailto:anton@smedberg.eu)
+<p align="center"><a href="https://antonsmedberg.pages.dev/"><img src="assets/wake.svg" width="600" alt="Visit my interactive Malmö harbour"></a></p>
+
+<p align="center">
+  <strong>Open to iOS, Android, Java and QA&nbsp;roles</strong><br>
+  Skåne · Copenhagen · Remote<br><br>
+  <picture><img src="assets/contact.svg" width="18" align="absmiddle" alt=""></picture>&nbsp;<a href="mailto:anton@smedberg.eu">anton@smedberg.eu</a>
+</p>
