@@ -34,12 +34,12 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
 <p>
   <a href="https://antonsmedberg.pages.dev/work/subtl">
     <picture>
-      <source media="(max-width: 379px)" width="50" srcset="assets/subtl-sky-small.svg">
-      <source media="(max-width: 650px), (min-width: 768px) and (max-width: 950px)" width="64" srcset="assets/subtl-sky-mid.svg">
-      <img align="left" src="assets/subtl-sky-full.svg" width="74" alt="">
+      <source media="(max-width: 379px)" width="50" srcset="assets/subtl-clear-small.svg">
+      <source media="(max-width: 650px), (min-width: 768px) and (max-width: 950px)" width="64" srcset="assets/subtl-clear-mid.svg">
+      <img align="left" src="assets/subtl-clear-full.svg" width="74" alt="">
     </picture>
     <strong>Subtl ↗</strong></a><br>
-  Subtl creates video captions directly on your&nbsp;iPhone.<br>Core Text keeps captions aligned from preview&nbsp;to&nbsp;export.<br clear="all">
+  Subtl captions videos on&nbsp;your&nbsp;iPhone.<br>Core Text preserves the layout&nbsp;on&nbsp;export.<br clear="all">
 </p>
 
 <p>

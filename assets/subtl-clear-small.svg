@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 2360">
+  <title>Subtl</title>
+  <defs>
+    <path id="blade" d="M 726.611 255.884 A 243.51 243.51 0 1 0 414 601.272 A 393.835 393.835 0 0 1 726.611 255.884 Z"/>
+  </defs>
+  <g transform="translate(500 500) scale(1.165) translate(-500 -500)" stroke-linejoin="round">
+    <g transform="translate(0 11)">
+      <use href="#blade" fill="#489FD1" stroke="#489FD1" stroke-width="12"/>
+      <use href="#blade" fill="#3185B8" stroke="#3185B8" stroke-width="19" transform="rotate(180 500 500)"/>
+    </g>
+    <use href="#blade" fill="#8ECAF0" stroke="#489FD1" stroke-width="12"/>
+    <use href="#blade" fill="#FFFFFF" stroke="#3185B8" stroke-width="19" transform="rotate(180 500 500)"/>
+  </g>
+</svg>
