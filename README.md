@@ -20,7 +20,7 @@
   <picture><img src="assets/mark-linkedin.svg" width="18" align="absmiddle" alt=""></picture>&nbsp;<a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/"><strong>LinkedIn</strong></a>
 </p>
 
-I work mainly on **iOS** in Swift and SwiftUI. I built live camera controls for iPhone at **Axis Communications** and an **Android** chat app in Kotlin at **Weavy**. I also write **Java** services with Spring&nbsp;Boot.
+I specialise in **iOS development** with Swift and SwiftUI. At **Axis Communications**, I built controls that let iPhone users pan, tilt and zoom remote cameras. At **Weavy**, I developed an **Android** chat app in Kotlin. I also build **Java** services with Spring&nbsp;Boot.
 
 <h2 id="selected-work">
   <picture>
@@ -37,7 +37,7 @@ I work mainly on **iOS** in Swift and SwiftUI. I built live camera controls for 
       <img align="left" src="assets/subtl-sky-full.svg" width="74" alt="">
     </picture>
     <strong>Subtl ↗</strong></a><br>
-  A caption editor that transcribes video on your iPhone.<br>Core Text keeps captions aligned from preview to export.<br clear="all">
+  Subtl creates video captions directly on your iPhone.<br>Core Text keeps captions aligned from preview to export.<br clear="all">
 </p>
 
 <p>
@@ -48,7 +48,7 @@ I work mainly on **iOS** in Swift and SwiftUI. I built live camera controls for 
       <img align="left" src="assets/crumb-cookie-full.webp" width="74" alt="">
     </picture>
     <strong>Crumb Bandit ↗</strong></a><br>
-  A chase game built in Swift for Godot and SpriteKit.<br>I wrote a bot to catch impossible&nbsp;jumps.<br clear="all">
+  I built a chase game in Swift for Godot and SpriteKit.<br>My test bot checks whether players have time to jump.<br clear="all">
 </p>
 
 <h2 id="public-projects">
@@ -58,18 +58,19 @@ I work mainly on **iOS** in Swift and SwiftUI. I built live camera controls for 
   </picture>
 </h2>
 
-<picture><img src="assets/mark-device.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/DeviceMonitor"><strong>DeviceMonitor</strong></a> shows which devices are on your Wi-Fi and tracks outages.
+<picture><img src="assets/mark-device.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/DeviceMonitor"><strong>DeviceMonitor</strong></a> tracks connected devices and logs Wi-Fi outages.
 
-<picture><img src="assets/mark-metal.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/MetalVisualKit"><strong>MetalVisualKit</strong></a> brings GPU particles and live LiDAR point clouds to SwiftUI.
+<picture><img src="assets/mark-metal.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/MetalVisualKit"><strong>MetalVisualKit</strong></a> renders particle effects and live LiDAR point clouds in SwiftUI.
 
-<picture><img src="assets/mark-target.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/Traffbild"><strong>Träffbild</strong></a> scores paper targets from photos and flags close calls for review.
+<picture><img src="assets/mark-target.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/Traffbild"><strong>Träffbild</strong></a> scores paper targets from photos and flags borderline shots for review.
 
-<picture><img src="assets/mark-pull.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; I fixed [SwiftUI trace analysis in Python’s safe path mode](https://github.com/AvdLee/SwiftUI-Agent-Skill/pull/96) and updated [Bitcraze’s iOS docs](https://github.com/bitcraze/crazyflie2-ios-client/pull/50).
+<picture><img src="assets/mark-pull.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; I fixed [a SwiftUI trace analysis issue in Python’s safe path mode](https://github.com/AvdLee/SwiftUI-Agent-Skill/pull/96) and updated [Bitcraze’s iOS documentation](https://github.com/bitcraze/crazyflie2-ios-client/pull/50).
 
 <p align="center"><a href="https://antonsmedberg.pages.dev/"><img src="assets/code-line.svg" width="600" alt="Visit my interactive Malmö harbour"></a></p>
 
 <p align="center">
   <strong>Open to iOS, Android, Java and QA&nbsp;roles</strong><br>
-  Skåne · Copenhagen · Remote<br><br>
+  Anywhere in Sweden or Denmark · Remote<br>
+  I’m happy to relocate for the right&nbsp;opportunity.<br><br>
   <picture><img src="assets/mark-contact.svg" width="18" align="absmiddle" alt=""></picture>&nbsp;<a href="mailto:anton@smedberg.eu">anton@smedberg.eu</a>
 </p>
