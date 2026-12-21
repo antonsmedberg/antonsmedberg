@@ -15,30 +15,9 @@
 </h3>
 
 <p align="center">
-  <a href="https://antonsmedberg.pages.dev/"><picture>
-      <source media="(prefers-color-scheme: dark) and (max-width: 359px)" srcset="assets/summer-folio-dark.svg" width="89">
-      <source media="(max-width: 359px)" srcset="assets/summer-folio-light.svg" width="89">
-      <source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/summer-folio-dark.svg" width="102">
-      <source media="(max-width: 479px)" srcset="assets/summer-folio-light.svg" width="102">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/summer-folio-dark.svg" width="108">
-      <img src="assets/summer-folio-light.svg" width="108" alt="Portfolio">
-    </picture></a>
-  <a href="https://antonsmedberg.pages.dev/cv/"><picture>
-      <source media="(prefers-color-scheme: dark) and (max-width: 359px)" srcset="assets/summer-cv-dark.svg" width="50">
-      <source media="(max-width: 359px)" srcset="assets/summer-cv-light.svg" width="50">
-      <source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/summer-cv-dark.svg" width="57">
-      <source media="(max-width: 479px)" srcset="assets/summer-cv-light.svg" width="57">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/summer-cv-dark.svg" width="61">
-      <img src="assets/summer-cv-light.svg" width="61" alt="CV">
-    </picture></a>
-  <a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/"><picture>
-      <source media="(prefers-color-scheme: dark) and (max-width: 359px)" srcset="assets/summer-linkedin-dark.svg" width="87">
-      <source media="(max-width: 359px)" srcset="assets/summer-linkedin-light.svg" width="87">
-      <source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/summer-linkedin-dark.svg" width="100">
-      <source media="(max-width: 479px)" srcset="assets/summer-linkedin-light.svg" width="100">
-      <source media="(prefers-color-scheme: dark)" srcset="assets/summer-linkedin-dark.svg" width="105">
-      <img src="assets/summer-linkedin-light.svg" width="105" alt="LinkedIn">
-    </picture></a>
+  <a href="https://antonsmedberg.pages.dev/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 359px)" srcset="assets/summer-folio-dark.svg" width="89"><source media="(max-width: 359px)" srcset="assets/summer-folio-light.svg" width="89"><source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/summer-folio-dark.svg" width="102"><source media="(max-width: 479px)" srcset="assets/summer-folio-light.svg" width="102"><source media="(prefers-color-scheme: dark)" srcset="assets/summer-folio-dark.svg" width="108"><img src="assets/summer-folio-light.svg" width="108" alt="Portfolio"></picture></a>
+  <a href="https://antonsmedberg.pages.dev/cv/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 359px)" srcset="assets/summer-cv-dark.svg" width="50"><source media="(max-width: 359px)" srcset="assets/summer-cv-light.svg" width="50"><source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/summer-cv-dark.svg" width="57"><source media="(max-width: 479px)" srcset="assets/summer-cv-light.svg" width="57"><source media="(prefers-color-scheme: dark)" srcset="assets/summer-cv-dark.svg" width="61"><img src="assets/summer-cv-light.svg" width="61" alt="CV"></picture></a>
+  <a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 359px)" srcset="assets/summer-linkedin-dark.svg" width="87"><source media="(max-width: 359px)" srcset="assets/summer-linkedin-light.svg" width="87"><source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/summer-linkedin-dark.svg" width="100"><source media="(max-width: 479px)" srcset="assets/summer-linkedin-light.svg" width="100"><source media="(prefers-color-scheme: dark)" srcset="assets/summer-linkedin-dark.svg" width="105"><img src="assets/summer-linkedin-light.svg" width="105" alt="LinkedIn"></picture></a>
 </p>
 
 I specialise in **iOS development** with Swift and SwiftUI. At Axis Communications, I built controls that let iPhone users pan, tilt and zoom remote cameras. At Weavy, I developed an **Android** chat app in Kotlin. I also build **Java** services with Spring&nbsp;Boot.
@@ -58,7 +37,7 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
       <img align="left" src="assets/subtl-sky-full.svg" width="74" alt="">
     </picture>
     <strong>Subtl ↗</strong></a><br>
-  Subtl creates video captions directly on your iPhone.<br>Core Text keeps captions aligned from preview to export.<br clear="all">
+  Subtl creates video captions directly on your&nbsp;iPhone.<br>Core Text keeps captions aligned from preview&nbsp;to&nbsp;export.<br clear="all">
 </p>
 
 <p>
@@ -69,7 +48,7 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
       <img align="left" src="assets/crumb-cookie-full.webp" width="74" alt="">
     </picture>
     <strong>Crumb Bandit ↗</strong></a><br>
-  I built a chase game in Swift for Godot and SpriteKit.<br>My test bot checks whether players have time to jump.<br clear="all">
+  I built a chase game in Swift for Godot&nbsp;and&nbsp;SpriteKit.<br>My test bot checks whether players have time&nbsp;to&nbsp;jump.<br clear="all">
 </p>
 
 <h2 id="public-projects">
@@ -79,7 +58,7 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
   </picture>
 </h2>
 
-<picture><img src="assets/summer-device.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/DeviceMonitor"><strong>DeviceMonitor</strong></a> tracks connected devices and logs Wi-Fi outages.
+<picture><img src="assets/summer-device.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/DeviceMonitor"><strong>DeviceMonitor</strong></a> tracks connected devices and logs Wi‑Fi&nbsp;outages.
 
 <picture><img src="assets/summer-metal.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/MetalVisualKit"><strong>MetalVisualKit</strong></a> renders particle effects and live LiDAR point clouds in SwiftUI.
 
@@ -87,10 +66,7 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
 
 <picture><img src="assets/summer-pull.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; I fixed [a SwiftUI trace analysis issue in Python’s safe path mode](https://github.com/AvdLee/SwiftUI-Agent-Skill/pull/96) and updated [Bitcraze’s iOS documentation](https://github.com/bitcraze/crazyflie2-ios-client/pull/50).
 
-<p align="center"><a href="https://antonsmedberg.pages.dev/"><picture>
-      <source media="(max-width: 479px)" srcset="assets/summer-tide-small.svg" width="300">
-      <img src="assets/summer-tide.svg" width="480" alt="Explore Malmö harbour in my portfolio">
-    </picture></a></p>
+<p align="center"><a href="https://antonsmedberg.pages.dev/"><picture><source media="(max-width: 479px)" srcset="assets/summer-tide-small.svg" width="300"><img src="assets/summer-tide.svg" width="480" alt="Explore Malmö harbour in my portfolio"></picture></a></p>
 
 <p align="center">
   <strong>Open to iOS, Android, Java and QA&nbsp;roles</strong><br>
