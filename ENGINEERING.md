@@ -4,28 +4,28 @@
 
 ## What happens when a tunnel connection drops?
 
-A simulated conveyor bearing sends a temperature and vibration reading. The connection drops before the gateway receives confirmation. The gateway needs to try again, even if the server already saved the sample.
+I used a simulated conveyor bearing to test what happens when the connection drops before a gateway gets a reply. The gateway has to retry, even if the server already saved the sample.
 
 | Component | Responsibility | Decision |
 | --- | --- | --- |
-| [Sensor · C17](https://github.com/antonsmedberg/MineRelay/blob/e172b995f7f332451820b63e88c15f761eb6eac3/node/frame.c) | Encode the reading | A fixed 28-byte frame avoids dependence on compiler padding. The CRC detects accidental corruption. |
-| [MineRelay · Kotlin](https://github.com/antonsmedberg/MineRelay/blob/e172b995f7f332451820b63e88c15f761eb6eac3/docs/design.md) | Preserve unsent readings | A bounded disk queue keeps the original frame until acknowledgement. Conflicts stay available for inspection. |
-| [SensorLedger · Java and Spring Boot](https://github.com/antonsmedberg/SensorLedger/blob/f92f9a9e6ec71d45cb21919824683e039bdec345/docs/design.md) | Preserve history | A database key on asset and sequence prevents duplicates. A late reading remains available without rolling back the latest value. |
+| [Sensor · C17](https://github.com/antonsmedberg/MineRelay/blob/ae10efa5363dbf00a878c2c13ea5d25e49705d6e/node/frame.c) | Encode the reading | A fixed 28-byte frame avoids dependence on compiler padding. The CRC detects accidental corruption. |
+| [MineRelay · Kotlin](https://github.com/antonsmedberg/MineRelay/blob/ae10efa5363dbf00a878c2c13ea5d25e49705d6e/docs/design.md) | Preserve unsent readings | A bounded disk queue keeps the original frame until acknowledgement. Conflicts stay available for inspection. |
+| [SensorLedger · Java and Spring Boot](https://github.com/antonsmedberg/SensorLedger/blob/9fe4b8d2c92f8d7a1265200067a2d3e3565a2e9e/docs/design.md) | Preserve history | A database key on asset and sequence prevents duplicates. A late reading remains available without rolling back the latest value. |
 
-**[Run the outage demo](https://github.com/antonsmedberg/SensorLedger#run-the-system)** · [See the integration script](https://github.com/antonsmedberg/SensorLedger/blob/f92f9a9e6ec71d45cb21919824683e039bdec345/scripts/run-pair.sh)
+**[Run the outage demo](https://github.com/antonsmedberg/SensorLedger#run-the-system)** · [See the integration script](https://github.com/antonsmedberg/SensorLedger/blob/9fe4b8d2c92f8d7a1265200067a2d3e3565a2e9e/scripts/run-pair.sh)
 
-The demo stops the backend, queues a sample and attempts an upload. It checks that the same sample survives a new gateway process, reaches the server after reconnection, survives a backend restart and can be replayed. A [separate HTTP test](https://github.com/antonsmedberg/SensorLedger/blob/f92f9a9e6ec71d45cb21919824683e039bdec345/src/test/java/eu/smedberg/sensorledger/ApiTest.java) sends 16 concurrent copies. One creates the row and 15 receive replay acknowledgements.
+I start the demo with the server offline and queue a sample. After reconnecting, I check the temperature and vibration, restart the server and send the same bytes again. A [separate HTTP test](https://github.com/antonsmedberg/SensorLedger/blob/9fe4b8d2c92f8d7a1265200067a2d3e3565a2e9e/src/test/java/eu/smedberg/sensorledger/ApiTest.java) sends 16 concurrent copies. One request creates the row and the other 15 receive replay acknowledgements.
 
 ### Test results
 
 | Suite | Result | Evidence |
 | --- | ---: | --- |
-| MineRelay | 31 passed | [Gateway tests](https://github.com/antonsmedberg/MineRelay/blob/e172b995f7f332451820b63e88c15f761eb6eac3/src/test/kotlin/eu/smedberg/minerelay/OutboxTest.kt) · [GitHub Actions](https://github.com/antonsmedberg/MineRelay/actions/runs/50793049408) |
-| SensorLedger | 16 passed | [Frame tests](https://github.com/antonsmedberg/SensorLedger/blob/f92f9a9e6ec71d45cb21919824683e039bdec345/src/test/java/eu/smedberg/sensorledger/ReadingTest.java) · [GitHub Actions](https://github.com/antonsmedberg/SensorLedger/actions/runs/50793200485) |
+| MineRelay | 38 passed | [Gateway tests](https://github.com/antonsmedberg/MineRelay/blob/ae10efa5363dbf00a878c2c13ea5d25e49705d6e/src/test/kotlin/eu/smedberg/minerelay/OutboxTest.kt) · [GitHub Actions](https://github.com/antonsmedberg/MineRelay/actions/runs/50810424883) |
+| SensorLedger | 19 passed | [Frame tests](https://github.com/antonsmedberg/SensorLedger/blob/9fe4b8d2c92f8d7a1265200067a2d3e3565a2e9e/src/test/java/eu/smedberg/sensorledger/ReadingTest.java) · [GitHub Actions](https://github.com/antonsmedberg/SensorLedger/actions/runs/50810842521) |
 
-All 47 JVM tests passed on both Java 25 and Java 27. The [C test](https://github.com/antonsmedberg/MineRelay/blob/e172b995f7f332451820b63e88c15f761eb6eac3/node/test.c) and the two-application demo are separate checks. Successful main builds deliver executable JARs and checksums through GitHub Actions.
+All 57 JVM tests passed on both Java 25 and Java 27. The [C test](https://github.com/antonsmedberg/MineRelay/blob/ae10efa5363dbf00a878c2c13ea5d25e49705d6e/node/test.c) and the two-application demo are separate checks. Successful main builds deliver executable JARs and checksums through GitHub Actions.
 
-This project uses synthetic readings and a host-compiled C encoder. A field trial would need physical sensors, device identities, operational monitoring and tests under power loss. [Deployment boundaries](https://github.com/antonsmedberg/SensorLedger/blob/f92f9a9e6ec71d45cb21919824683e039bdec345/docs/design.md#deployment-boundaries)
+The C sensor simulation runs on a computer. A field trial would need physical sensors, device identities, monitoring and power-loss tests. [Deployment boundaries](https://github.com/antonsmedberg/SensorLedger/blob/9fe4b8d2c92f8d7a1265200067a2d3e3565a2e9e/docs/design.md#deployment-boundaries)
 
 ## Three iOS engineering decisions
 

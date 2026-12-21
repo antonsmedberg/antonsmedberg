@@ -74,7 +74,7 @@ My mining telemetry demo pairs a **Kotlin** gateway with a **Java** API built wi
 
 <picture><img src="assets/summer-pull.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; I fixed [a SwiftUI trace analysis issue in Python’s safe path mode](https://github.com/AvdLee/SwiftUI-Agent-Skill/pull/96) and updated [Bitcraze’s iOS documentation](https://github.com/bitcraze/crazyflie2-ios-client/pull/50).
 
-<picture><img src="assets/summer-verify.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/antonsmedberg/blob/main/ENGINEERING.md"><strong>Engineering notes</strong></a> · 47 JVM tests, architecture and a step-by-step outage demo.
+<picture><img src="assets/summer-verify.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/antonsmedberg/blob/main/ENGINEERING.md"><strong>Engineering notes</strong></a> · 57 JVM tests, architecture and a step-by-step outage demo.
 
 <p align="center"><a href="https://antonsmedberg.pages.dev/"><picture><source media="(max-width: 479px)" srcset="assets/summer-tide-small.svg" width="300"><img src="assets/summer-tide.svg" width="480" alt="Explore Malmö harbour in my portfolio"></picture></a></p>
 
