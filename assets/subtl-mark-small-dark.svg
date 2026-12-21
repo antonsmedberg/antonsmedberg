@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="2675" viewBox="0 0 1000 2675">
+  <title>Subtl</title>
+  <defs>
+    <linearGradient id="sky" x1="0.08" y1="0" x2=".92" y2="1"><stop stop-color="#d8f3ff"/><stop offset=".55" stop-color="#91d6fb"/><stop offset="1" stop-color="#4395da"/></linearGradient>
+    <linearGradient id="ink" x1="0.08" y1="0" x2=".92" y2="1"><stop stop-color="#ffffff"/><stop offset=".55" stop-color="#ebeef5"/><stop offset="1" stop-color="#abbdd0"/></linearGradient>
+    <path id="blade" d="M 726.611 255.884 A 243.51 243.51 0 1 0 414 601.272 A 393.835 393.835 0 0 1 726.611 255.884 Z"/>
+  </defs>
+  <g transform="translate(500 500) scale(1.19) translate(-500 -500)">
+    <use href="#blade" fill="url(#sky)"/>
+    <use href="#blade" fill="url(#ink)" transform="rotate(180 500 500)"/>
+  </g>
+</svg>
