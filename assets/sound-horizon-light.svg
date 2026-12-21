@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="52" viewBox="0 0 520 52">
+  <title>Öresund at sunset</title>
+  <defs>
+    <linearGradient id="tide"><stop stop-color="#128adc" stop-opacity="0"/><stop offset=".43" stop-color="#128adc"/><stop offset=".57" stop-color="#128adc"/><stop offset="1" stop-color="#128adc" stop-opacity="0"/></linearGradient>
+    <linearGradient id="sun" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#ffe162"/><stop offset="1" stop-color="#ff9139"/></linearGradient>
+    <linearGradient id="cable"><stop stop-color="#0861b0"/><stop offset=".15" stop-color="#085aa3"/><stop offset=".85" stop-color="#085aa3"/><stop offset="1" stop-color="#0861b0"/></linearGradient>
+  </defs>
+  <path d="M244 34a16 16 0 1 1 32 0Z" fill="url(#sun)"/>
+  <g transform="translate(20 -1.5)" fill="#316fa7"><path d="M277 11c2-1 5-.5 6.4 1.5 1-3.1 3.2-4.3 6.7-4.9-3.1 1.4-4.9 3.4-6.2 7.3-2.1-2.2-3.9-3.5-6.9-3.9Z"/><path d="M291 15c2.2.1 3.2.7 4.1 1.7 1-1 2.4-1.6 4.8-1.4-2.6.7-3.5 1.6-4.7 3.4-1-1.7-2.1-2.8-4.2-3.7Z"/></g>
+  <g stroke="url(#cable)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m205 28 31-16 24 15 24-15 31 16M216 28l20-12 16 11m16 0 16-11 20 12m-78 0 10-8 9 7m30 0 9-7 10 8" stroke-width="1.05"/>
+    <path d="M236 9v25m48-25v25" stroke="#085aa3" stroke-width="2.55"/>
+    <path d="M164 34.6Q260 19 356 34.6" stroke-width="2.25"/>
+    <path d="M184 31.7v2.2m13-3.4v3.2m13-4.7v4.7m13-5.7v5.7m74-5.7v5.7m13-4.7v4.7m13-3.2v3.2m13-2.2v2.2" stroke-width="1.55"/>
+  </g>
+  <path d="M1 34.6h220c14 0 18 .75 39 .75s25-.75 39-.75h220" stroke="url(#tide)" fill="none" stroke-width="1.35"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M203 38.6h20m8 0h15m28 0h17m6 0h17m-90 3.8h16m42 0h8M240 46h8m25 0h4" stroke="#128adc" opacity=".72" stroke-width="1.4"/>
+    <path d="M250 38.8h19m-14.5 3.85h12m-11 3.35h5" stroke="#ffb237" stroke-width="1.85"/>
+  </g>
+</svg>
