@@ -26,8 +26,8 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
 
 <h2 id="selected-work">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/sound-selected-dark.svg">
-    <img width="191" src="assets/sound-selected-light.svg" alt="Selected work">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/harbour-selected-dark.svg">
+    <img width="200" src="assets/harbour-selected-light.svg" alt="Selected work">
   </picture>
 </h2>
 
@@ -55,8 +55,8 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
 
 <h2 id="public-projects">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/sound-projects-dark.svg">
-    <img width="195" src="assets/sound-projects-light.svg" alt="Public projects">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/harbour-projects-dark.svg">
+    <img width="198" src="assets/harbour-projects-light.svg" alt="Public projects">
   </picture>
 </h2>
 
@@ -68,7 +68,7 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
 
 <picture><img src="assets/summer-pull.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; I fixed [a SwiftUI trace analysis issue in Python’s safe path mode](https://github.com/AvdLee/SwiftUI-Agent-Skill/pull/96) and updated [Bitcraze’s iOS documentation](https://github.com/bitcraze/crazyflie2-ios-client/pull/50).
 
-<p align="center"><a href="https://antonsmedberg.pages.dev/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/sound-horizon-compact-dark.svg" width="332"><source media="(max-width: 479px)" srcset="assets/sound-horizon-compact-light.svg" width="332"><source media="(prefers-color-scheme: dark)" srcset="assets/sound-horizon-dark.svg"><img src="assets/sound-horizon-light.svg" width="520" alt="Explore Malmö harbour in my portfolio"></picture></a></p>
+<p align="center"><a href="https://antonsmedberg.pages.dev/"><picture><source media="(max-width: 479px)" srcset="assets/summer-tide-small.svg" width="300"><img src="assets/summer-tide.svg" width="480" alt="Explore Malmö harbour in my portfolio"></picture></a></p>
 
 <p align="center">
   <strong>Open to iOS, Android, Java and QA&nbsp;roles</strong><br>
