@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 36">
+  <defs>
+    <linearGradient id="tide" gradientUnits="userSpaceOnUse" x1="0" x2="600"><stop stop-color="#128FDC" stop-opacity="0"/><stop offset=".48" stop-color="#36ABEC"/><stop offset=".52" stop-color="#36ABEC"/><stop offset="1" stop-color="#128FDC" stop-opacity="0"/></linearGradient>
+    <linearGradient id="fold" x2=".28" y2="1"><stop stop-color="#FF8351"/><stop offset="1" stop-color="#F2331C"/></linearGradient>
+  </defs>
+  <path d="M0 22H600" stroke="url(#tide)" fill="none" stroke-width="1.2"/>
+  <g transform="translate(277 1)">
+    <path d="M0 4 22 9 46 3 23 19Z" fill="#B52721"/>
+    <path d="M9 10 23 0 37 10 23 16Z" fill="#FE7248"/>
+    <path d="M23 0v15L37 10Z" fill="#D52D22"/>
+    <path d="m0 4 23 9L46 3 36 20 10 20Z" fill="url(#fold)"/>
+    <path d="m46 3-23 10v7h13Z" fill="#D52D22"/>
+  </g>
+  <g stroke="url(#tide)" stroke-linecap="round" stroke-width="1.7" fill="none"><path d="M248 26h34m5 0h10m6 0h28m4 0h19 M270 30h25m5 0h28 M288 34h17"/></g>
+</svg>

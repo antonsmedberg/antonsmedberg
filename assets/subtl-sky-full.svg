@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <title>Subtl</title>
+  <defs>
+    <path id="blade" d="M 726.611 255.884 A 243.51 243.51 0 1 0 414 601.272 A 393.835 393.835 0 0 1 726.611 255.884 Z"/>
+    <filter id="rim" x="-35%" y="-30%" width="170%" height="170%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="13" stdDeviation="30" flood-color="#32628C" flood-opacity=".28"/>
+      <feDropShadow dx="0" dy="1" stdDeviation="5" flood-color="#4F89AF" flood-opacity=".40"/>
+    </filter>
+  </defs>
+  <g transform="translate(500 500) scale(1.12) translate(-500 -500)" filter="url(#rim)">
+    <use href="#blade" fill="#8ECAF0"/>
+    <use href="#blade" fill="#FFFFFF" transform="rotate(180 500 500)"/>
+  </g>
+</svg>
