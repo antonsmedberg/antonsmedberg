@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="50" height="26.5" viewBox="0 0 50 26.5">
+  <title>CV</title>
+  <g transform="translate(2.25 3.85) scale(.79)"><path d="M5.5 2h9l5.8 5.8v12c0 1.5-.9 2.2-2.1 2.2H5.5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Z" fill="#e1f6ff" stroke="#1983d1" stroke-width="1.7" stroke-linejoin="round"/><path fill="#35b3ef" d="M13.6 2v4.7q0 2 2 2h4.8Z"/><path d="M7.6 12.1h8.5M7.6 16.3h6.2" fill="none" stroke="#1360b2" stroke-linecap="round" stroke-width="1.95"/></g>
+  <g fill="#075da9" transform="translate(25.25 18.75) scale(0.0144 -0.0144)">
+    <path transform="translate(0 0)" d="M423 -12Q344 -12 276.5 17Q209 46 159 97.5Q109 149 81.5 219Q54 289 54 373Q54 456 81.5 526.5Q109 597 159 648.5Q209 700 276 728.5Q343 757 423 757Q502 757 565 730Q628 703 671.5 659Q715 615 733 564L623 512Q600 571 548.5 608Q497 645 423 645Q351 645 294.5 610.5Q238 576 207 515Q176 454 176 373Q176 291 207 229.5Q238 168 294.5 134Q351 100 423 100Q497 100 548.5 137Q600 174 623 232L733 181Q715 130 671.5 86Q628 42 565 15Q502 -12 423 -12Z"/>
+    <path transform="translate(766 0)" d="M274 0L11 745L143 745L356 114L330 114L542 745L675 745L412 0Z"/>
+  </g>
+</svg>
