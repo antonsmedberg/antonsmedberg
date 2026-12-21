@@ -22,7 +22,9 @@
   <a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 359px)" srcset="assets/summer-linkedin-dark.svg" width="87"><source media="(max-width: 359px)" srcset="assets/summer-linkedin-light.svg" width="87"><source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/summer-linkedin-dark.svg" width="100"><source media="(max-width: 479px)" srcset="assets/summer-linkedin-light.svg" width="100"><source media="(prefers-color-scheme: dark)" srcset="assets/summer-linkedin-dark.svg" width="105"><img src="assets/summer-linkedin-light.svg" width="105" alt="LinkedIn"></picture></a>
 </p>
 
-I specialise in **iOS development** with Swift and SwiftUI. At Axis Communications, I built controls that let iPhone users pan, tilt and zoom remote cameras. At Weavy, I developed an **Android** chat app in Kotlin. I also build **Java** services with Spring&nbsp;Boot.
+I specialise in **iOS development** with Swift and SwiftUI. At Axis Communications, I built controls that let iPhone users pan, tilt and zoom remote cameras. At Weavy, I developed an **Android** chat app in Kotlin.
+
+My mining telemetry demo pairs a **Kotlin** gateway with a **Java** API built with Spring Boot. It simulates a tunnel network outage and shows how queued readings reach the server once the link returns.
 
 <h2 id="selected-work">
   <picture>
@@ -60,6 +62,10 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
   </picture>
 </h2>
 
+<picture><img src="assets/summer-node.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/MineRelay"><strong>MineRelay</strong></a> buffers readings from a C sensor simulator in a Kotlin gateway.
+
+<picture><img src="assets/summer-ledger.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/SensorLedger"><strong>SensorLedger</strong></a> handles retries in Java without duplicating readings.
+
 <picture><img src="assets/summer-device.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/DeviceMonitor"><strong>DeviceMonitor</strong></a> tracks connected devices and logs Wi‑Fi&nbsp;outages.
 
 <picture><img src="assets/summer-metal.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/MetalVisualKit"><strong>MetalVisualKit</strong></a> renders particle effects and live LiDAR point clouds in SwiftUI.
@@ -68,10 +74,12 @@ I specialise in **iOS development** with Swift and SwiftUI. At Axis Communicatio
 
 <picture><img src="assets/summer-pull.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; I fixed [a SwiftUI trace analysis issue in Python’s safe path mode](https://github.com/AvdLee/SwiftUI-Agent-Skill/pull/96) and updated [Bitcraze’s iOS documentation](https://github.com/bitcraze/crazyflie2-ios-client/pull/50).
 
+<picture><img src="assets/summer-verify.svg" width="20" align="absmiddle" alt=""></picture>&nbsp; <a href="https://github.com/antonsmedberg/antonsmedberg/blob/main/ENGINEERING.md"><strong>Engineering notes</strong></a> · 47 JVM tests, architecture and a step-by-step outage demo.
+
 <p align="center"><a href="https://antonsmedberg.pages.dev/"><picture><source media="(max-width: 479px)" srcset="assets/summer-tide-small.svg" width="300"><img src="assets/summer-tide.svg" width="480" alt="Explore Malmö harbour in my portfolio"></picture></a></p>
 
 <p align="center">
-  <strong>Open to iOS, Android, Java and QA&nbsp;roles</strong><br>
+  <strong>Open to mobile, backend and QA&nbsp;roles</strong><br>
   Anywhere in Sweden or Denmark · Remote<br>
   I’m happy to relocate for the right&nbsp;opportunity.<br><br>
   <picture><img src="assets/summer-mail.svg" width="18" align="absmiddle" alt=""></picture>&nbsp;<a href="mailto:anton@smedberg.eu">anton@smedberg.eu</a>
