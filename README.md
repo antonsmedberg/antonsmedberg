@@ -22,7 +22,9 @@
   <a href="https://www.linkedin.com/in/anton-smedberg-a9aa6121b/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 359px)" srcset="assets/summer-linkedin-dark.svg" width="87"><source media="(max-width: 359px)" srcset="assets/summer-linkedin-light.svg" width="87"><source media="(prefers-color-scheme: dark) and (max-width: 479px)" srcset="assets/summer-linkedin-dark.svg" width="100"><source media="(max-width: 479px)" srcset="assets/summer-linkedin-light.svg" width="100"><source media="(prefers-color-scheme: dark)" srcset="assets/summer-linkedin-dark.svg" width="105"><img src="assets/summer-linkedin-light.svg" width="105" alt="LinkedIn"></picture></a>
 </p>
 
-I specialise in **iOS development** with Swift and SwiftUI. At Axis Communications, I built controls that let iPhone users pan, tilt and zoom remote cameras. At Weavy, I developed an **Android** chat app in Kotlin.
+I specialise in **iOS development** with Swift and SwiftUI. In December 2026 I released [**Subtl Captions**](https://apps.apple.com/app/id6821991081) on the App Store. I designed, built and tested it on my own.
+
+During my internship at Axis Communications, I built controls that let iPhone users pan, tilt and zoom remote cameras. At Weavy, also as an intern, I built an **Android** chat app in Kotlin.
 
 My mining telemetry demo pairs a **Kotlin** gateway with a **Java** API built with Spring Boot. It simulates a tunnel network outage and shows how queued readings reach the server once the link returns.
 
@@ -40,8 +42,8 @@ My mining telemetry demo pairs a **Kotlin** gateway with a **Java** API built wi
       <source media="(max-width: 650px), (min-width: 768px) and (max-width: 950px)" width="64" srcset="assets/subtl-clear-mid.svg">
       <img align="left" src="assets/subtl-clear-full.svg" width="74" alt="">
     </picture>
-    <strong>Subtl ↗</strong></a><br>
-  Subtl captions videos on&nbsp;your&nbsp;iPhone.<br>Core Text preserves the layout&nbsp;on&nbsp;export.<br clear="all">
+    <strong>Subtl Captions ↗</strong></a><br>
+  Captions videos on your iPhone, with no account or&nbsp;server.<br><a href="https://apps.apple.com/app/id6821991081">Available on the&nbsp;App&nbsp;Store</a><br clear="all">
 </p>
 
 <p>
@@ -52,7 +54,7 @@ My mining telemetry demo pairs a **Kotlin** gateway with a **Java** API built wi
       <img align="left" src="assets/crumb-cookie-full.webp" width="74" alt="">
     </picture>
     <strong>Crumb Bandit ↗</strong></a><br>
-  I built a chase game in Swift for Godot&nbsp;and&nbsp;SpriteKit.<br>My test bot checks whether players have time&nbsp;to&nbsp;jump.<br clear="all">
+  I’m building a chase game in Swift for Godot and&nbsp;SpriteKit.<br>Tests check every&nbsp;obstacle.<br clear="all">
 </p>
 
 <h2 id="public-projects">
